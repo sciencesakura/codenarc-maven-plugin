@@ -84,7 +84,7 @@
     <maven.version>3.10.1</maven.version>
     <maven-plugin-annotations.version>3.16.0</maven-plugin-annotations.version>
     <maven-plugin-testing-harness.version>3.5.1</maven-plugin-testing-harness.version>
-    <mockito.version>5.24.0</mockito.version>
+    <mockito.version>5.25.0</mockito.version>
   </properties>
 
   <dependencies>
